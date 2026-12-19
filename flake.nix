@@ -2,7 +2,7 @@
   description = "schpet's Linear CLI (linear) for Linux and macOS, pinned to its GitHub releases with every hash cross-checked against the bytes";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
 
   # Offered, not imposed. Nix applies these only for a trusted user, and

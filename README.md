@@ -19,7 +19,7 @@ This flake packages that binary for Linux and macOS. CI keeps the pin current.
 ```nix
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     linear-cli.url = "github:danielbodart/linear-cli";
   };
 
