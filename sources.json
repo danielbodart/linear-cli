@@ -1,20 +1,20 @@
 {
-  "version": "4.2.2",
+  "version": "4.3.0",
   "sources": {
     "x86_64-linux": {
-      "url": "https://github.com/schpet/linear-cli/releases/download/v4.2.2/linear-x86_64-unknown-linux-gnu.tar.xz",
-      "hash": "sha256-tE2gG3og2NFUsEzVDEJbp8zdglkAdLgaeOpRL6gf5PQ=",
-      "size": 6512284
+      "url": "https://github.com/schpet/linear-cli/releases/download/v4.3.0/linear-x86_64-unknown-linux-gnu.tar.xz",
+      "hash": "sha256-XihH3p3fnM8WUHGornsLE+Nmvbw3uhH3awBk9BYNmcQ=",
+      "size": 6527900
     },
     "aarch64-linux": {
-      "url": "https://github.com/schpet/linear-cli/releases/download/v4.2.2/linear-aarch64-unknown-linux-gnu.tar.xz",
-      "hash": "sha256-/x0eaB1SVyy+QPgqxKvFxmqs9HUttodHAF5sg++uz/g=",
-      "size": 5914264
+      "url": "https://github.com/schpet/linear-cli/releases/download/v4.3.0/linear-aarch64-unknown-linux-gnu.tar.xz",
+      "hash": "sha256-4yjIw1o80PHXhDo9AYimiRMwuxyuL3CaodAMFv6e2Do=",
+      "size": 5968528
     },
     "aarch64-darwin": {
-      "url": "https://github.com/schpet/linear-cli/releases/download/v4.2.2/linear-aarch64-apple-darwin.tar.xz",
-      "hash": "sha256-zeUio42jUWrsF0GEzzFgA9U+6y2/BzN+Bp1avebBjBc=",
-      "size": 5668948
+      "url": "https://github.com/schpet/linear-cli/releases/download/v4.3.0/linear-aarch64-apple-darwin.tar.xz",
+      "hash": "sha256-cy28qPfYiAReyVlbThLM6u/hPdNk0hrvSwbe9TCkHF4=",
+      "size": 5708916
     }
   }
 }
